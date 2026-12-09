@@ -41,6 +41,12 @@ end
 local function Mapper()
 	local mapID = WorldMapFrame:GetMapID()
 	if not mapID then return end
+
+	local shown = ns.byMap[mapID]
+	if ExplorersMapDB.zoneMapsOnly and not shown then
+		return
+	end
+
 	if Stitched() then
 		local OM = OpenMapAPI
 		local u, v, zoom = OM.GetView()
@@ -51,7 +57,6 @@ local function Mapper()
 			return OM.MapFromWorld(mapID, wu, wv)
 		end, math.max(0.4, math.min(1, zoom / 5))
 	end
-	local shown = ns.byMap[mapID]
 	if shown then
 		return function(zone, x, y) if zone == shown then return x, y end end, 1
 	end

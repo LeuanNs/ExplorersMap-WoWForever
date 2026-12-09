@@ -13,7 +13,8 @@ ns.total, ns.done = 0, 0
 local T = ns.T
 
 local DEFAULTS = { lang = "eng", pins = true, zoneOnly = false, minimap = true, angle = 215, sort = 1, announce = true,
-	colorMode = "single", color = 1, size = 2, continentOnly = false, showFound = false, hideDungeons = false, guideArrow = false }
+	colorMode = "single", color = 1, size = 2, continentOnly = false, showFound = false, hideDungeons = false, guideArrow = false,
+	zoneMapsOnly = false }
 ns.PALETTE = { { 0.45, 0.72, 1 }, { 1, 0.82, 0.2 }, { 0.5, 0.95, 0.4 }, { 1, 0.38, 0.32 }, { 0.82, 0.55, 1 }, { 1, 0.6, 0.2 }, { 1, 1, 1 } }
 ns.REGION_COLORS = { { 1, 0.6, 0.2 }, { 0.45, 0.72, 1 }, { 0.82, 0.55, 1 } }                 -- Kalimdor, Eastern Kingdoms, islands
 ns.RISK_COLORS = { { 0.4, 0.9, 0.45 }, { 1, 0.85, 0.25 }, { 1, 0.55, 0.2 }, { 1, 0.3, 0.3 } }  -- safe, your level, risky, deadly

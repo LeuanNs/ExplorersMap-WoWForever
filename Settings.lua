@@ -78,21 +78,23 @@ local function Build(page)
 		page.checks[#page.checks + 1] = c
 	end
 	Box("OPT_PINS", 20, -132, 450, function() return ExplorersMapDB.pins end, function(on) ns.SetPins(on) end)
-	Box("OPT_ZONEONLY", 20, -156, 450, function() return ExplorersMapDB.zoneOnly end,
+	Box("OPT_ZONE_MAPS_ONLY", 20, -152, 450, function() return ExplorersMapDB.zoneMapsOnly end,
+		function(on) ExplorersMapDB.zoneMapsOnly = on end)
+	Box("OPT_ZONEONLY", 20, -172, 450, function() return ExplorersMapDB.zoneOnly end,
 		function(on) ExplorersMapDB.zoneOnly = on end)
-	Box("OPT_CONTINENT", 20, -180, 450, function() return ExplorersMapDB.continentOnly end,
+	Box("OPT_CONTINENT", 20, -192, 450, function() return ExplorersMapDB.continentOnly end,
 		function(on) ExplorersMapDB.continentOnly = on end)
-	Box("OPT_FOUND", 20, -204, 450, function() return ExplorersMapDB.showFound end,
+	Box("OPT_FOUND", 20, -212, 450, function() return ExplorersMapDB.showFound end,
 		function(on) ExplorersMapDB.showFound = on end)
-	Box("OPT_DUNGEONS", 490, -180, 268, function() return ExplorersMapDB.hideDungeons end,
+	Box("OPT_DUNGEONS", 490, -172, 268, function() return ExplorersMapDB.hideDungeons end,
 		function(on) ExplorersMapDB.hideDungeons = on end)
-	Box("OPT_ARROW", 490, -204, 268, function() return ExplorersMapDB.guideArrow end,
+	Box("OPT_ARROW", 490, -192, 268, function() return ExplorersMapDB.guideArrow end,
 		function(on) ExplorersMapDB.guideArrow = on end)
 	Box("OPT_MINIMAP", 490, -132, 268, function() return ExplorersMapDB.minimap ~= false end, function(on)
 		ExplorersMapDB.minimap = on
 		if ns.RefreshMinimapButton then ns.RefreshMinimapButton() end
 	end)
-	Box("OPT_ANNOUNCE", 490, -156, 268, function() return ExplorersMapDB.announce end,
+	Box("OPT_ANNOUNCE", 490, -152, 268, function() return ExplorersMapDB.announce end,
 		function(on) ExplorersMapDB.announce = on end)
 
 	-- their size

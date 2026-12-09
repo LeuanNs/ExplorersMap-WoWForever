@@ -39,6 +39,7 @@ ExplorersMap_Language({
 		SET_LANGUAGE_HINT = "Agrega el tuyo: mira la carpeta Languages dentro del addon.",
 		SET_PINS = "Pines del mapa",
 		OPT_PINS = "Mostrar los pines en el mapa del mundo",
+		OPT_ZONE_MAPS_ONLY = "Mostrar pines solo en mapas de zona",
 		OPT_ZONEONLY = "Solo la zona en la que estás",
 		OPT_CONTINENT = "Solo el continente en el que estás",
 		OPT_FOUND = "Mostrar también las áreas ya descubiertas",

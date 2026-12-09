@@ -46,6 +46,7 @@ ExplorersMap_Language({
 		SET_LANGUAGE_HINT = "Add your own: see the Languages folder inside the addon.",
 		SET_PINS = "Map pins",
 		OPT_PINS = "Show the pins on the world map",
+		OPT_ZONE_MAPS_ONLY = "Only show pins on zone maps",
 		OPT_ZONEONLY = "Only the zone you are in",
 		OPT_CONTINENT = "Only the continent you are on",
 		OPT_FOUND = "Also show the areas already discovered",
